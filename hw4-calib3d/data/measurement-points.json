@@ -1,0 +1,6 @@
+{
+  "pixels": [[412, 179], [407, 662]],
+  "truth_length_m": 0.126,
+  "screen_normal_distance_m": 0.26,
+  "projection_from_outer_bottom_right_cells": [1, 3]
+}

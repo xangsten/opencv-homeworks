@@ -1,0 +1,30 @@
+[
+  {
+    "depth_m": 2,
+    "disparity_px": 31.2,
+    "delta_disparity_px": 0.5,
+    "linear_delta_m": 0.032051282051282055,
+    "exact_delta_m": 0.03154574132492116
+  },
+  {
+    "depth_m": 5,
+    "disparity_px": 12.48,
+    "delta_disparity_px": 0.5,
+    "linear_delta_m": 0.20032051282051283,
+    "exact_delta_m": 0.19260400616332873
+  },
+  {
+    "depth_m": 8,
+    "disparity_px": 7.8,
+    "delta_disparity_px": 0.5,
+    "linear_delta_m": 0.5128205128205129,
+    "exact_delta_m": 0.48192771084337416
+  },
+  {
+    "depth_m": 12,
+    "disparity_px": 5.2,
+    "delta_disparity_px": 0.5,
+    "linear_delta_m": 1.153846153846154,
+    "exact_delta_m": 1.0526315789473681
+  }
+]

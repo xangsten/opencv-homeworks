@@ -1,0 +1,9 @@
+{
+  "reference_normal_m": 0.26,
+  "estimated_normal_m": 0.24208800639511008,
+  "reference_internal_origin_m": 0.2633704615176121,
+  "estimated_internal_origin_m": 0.24430808329862508,
+  "reference_outer_corner_m": 0.2683467905528218,
+  "estimated_outer_corner_m": 0.24734654139653897,
+  "optical_axis_z_m": 0.2432170484305318
+}

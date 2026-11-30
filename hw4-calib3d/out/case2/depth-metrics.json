@@ -1,0 +1,13 @@
+{
+  "roi_xyxy": [
+    80,
+    10,
+    220,
+    85
+  ],
+  "gt_pixels": 10500,
+  "coverage_pct": 100.0,
+  "median_truth_m": 5.2,
+  "median_prediction_m": 5.2,
+  "mae_m": 0.0003464100666173195
+}
